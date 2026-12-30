@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="banner.png" alt="Banner do perfil EduardoSAC" width="100%" />
+
 # EduardoSAC
 
 ### Aprender. Criar. Evoluir.
